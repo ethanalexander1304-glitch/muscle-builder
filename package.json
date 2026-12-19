@@ -1,0 +1,18 @@
+{
+  "name": "muscle-builder",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "papaparse": "^5.7.2",
+    "three": "^0.187.0"
+  }
+}

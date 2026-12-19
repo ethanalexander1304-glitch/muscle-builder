@@ -1,0 +1,14 @@
+title,start_time,exercise_title,set_index,set_type,weight_lbs,reps
+Push,2026-12-01 18:00:00,Bench Press (Barbell),0,normal,135,8
+Push,2026-12-01 18:00:00,Bench Press (Barbell),1,normal,135,8
+Push,2026-12-01 18:00:00,Bench Press (Barbell),2,normal,135,7
+Push,2026-12-01 18:00:00,Lateral Raise (Dumbbell),0,normal,15,12
+Push,2026-12-01 18:00:00,Lateral Raise (Dumbbell),1,normal,15,12
+Legs,2026-12-03 18:00:00,Squat (Barbell),0,normal,185,6
+Legs,2026-12-03 18:00:00,Squat (Barbell),1,normal,185,6
+Legs,2026-12-03 18:00:00,Hack Squat,0,normal,180,10
+Legs,2026-12-03 18:00:00,Hack Squat,1,normal,180,10
+Push,2026-12-15 18:00:00,Bench Press (Barbell),0,normal,140,8
+Push,2026-12-15 18:00:00,Bench Press (Barbell),1,normal,140,7
+Pull,2026-12-15 19:00:00,Lat Pulldown (Cable),0,normal,100,10
+Pull,2026-12-15 19:00:00,Lat Pulldown (Cable),1,normal,100,10

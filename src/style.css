@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+  background: #171614;
+  color: #eeeeee;
+}
+
+table { border-collapse: collapse; margin-top: 16px; }
+th, td { text-align: left; padding: 6px 16px; border-bottom: 1px solid #333; }
+
+.layout { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+#viewer { width: 420px; max-width: 100%; height: 600px; border: 1px solid #333; border-radius: 8px; overflow: hidden; }
+#viewer canvas { display: block; }
+.legend { font-size: 14px; }
+.swatch { display: inline-block; width: 12px; height: 12px; margin: 0 4px 0 12px; border-radius: 2px; }
+.hint { font-size: 13px; color: #888; }
+
+.side { max-width: 560px; }
+h2 { font-size: 18px; margin: 0 0 8px; }
+.findings { list-style: none; padding: 0; margin: 0 0 24px; max-height: 320px; overflow-y: auto; }
+.finding { padding: 8px 12px; margin-bottom: 6px; border-left: 4px solid #666; background: #1f1e1c; font-size: 14px; }
+.finding.high { border-left-color: #d9534f; }
+.finding.medium { border-left-color: #d9a441; }
+.finding.low { border-left-color: #4a90d9; }
