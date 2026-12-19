@@ -39,12 +39,21 @@ function renderAudit(findings) {
   const items = findings
     .map(
       (f) => `
-      <li class="finding ${f.severity}">
+      <li class="finding ${f.severity}" data-region="${f.regionId}">
         <strong>${f.type}: ${f.region}</strong><br>${f.message}
       </li>`
     )
     .join('')
   el.innerHTML = `<h2>Audit (${findings.length})</h2><ul class="findings">${items}</ul>`
+
+  // Clicking a finding highlights its region on the 3D model.
+  el.querySelectorAll('.finding').forEach((li) => {
+    li.addEventListener('click', () => {
+      el.querySelectorAll('.finding').forEach((x) => x.classList.remove('selected'))
+      li.classList.add('selected')
+      viewer.highlight(li.dataset.region)
+    })
+  })
 }
 
 function renderTable(volume, frequency) {
@@ -71,6 +80,7 @@ function showSplit(split, weeks) {
   renderTable(volume, frequency)
   renderAudit(auditSplit(volume, frequency, sessions))
   viewer.update(volume)
+  viewer.highlight(null)
 }
 
 const STORAGE_KEY = 'muscle-builder-data'

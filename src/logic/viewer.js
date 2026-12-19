@@ -100,5 +100,15 @@ export function createViewer(container) {
     }
   }
 
-  return { update }
+    // Make one region glow so it stands out. Pass null to clear.
+  function highlight(regionId) {
+    for (const list of Object.values(meshes)) {
+      for (const mesh of list) mesh.material.emissive.set('#000000')
+    }
+    for (const mesh of meshes[regionId] ?? []) {
+      mesh.material.emissive.set('#666666')
+    }
+  }
+
+  return { update, highlight }
 }

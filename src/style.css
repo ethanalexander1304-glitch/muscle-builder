@@ -23,3 +23,6 @@ h2 { font-size: 18px; margin: 0 0 8px; }
 .finding.high { border-left-color: #d9534f; }
 .finding.medium { border-left-color: #d9a441; }
 .finding.low { border-left-color: #4a90d9; }
+
+.finding { cursor: pointer; }
+.finding.selected { background: #2c2a27; outline: 1px solid #888; }
